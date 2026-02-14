@@ -1,0 +1,14 @@
+{
+  "entryPoints": [
+    "lib/auth/rbac.ts",
+    "lib/auth/session.ts",
+    "lib/schemas/entities.ts",
+    "lib/firebase/client.ts",
+    "lib/firebase/admin.ts"
+  ],
+  "out": "docs/typedoc",
+  "plugin": [],
+  "excludePrivate": true,
+  "excludeProtected": true,
+  "readme": "none"
+}
